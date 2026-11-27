@@ -1,0 +1,14 @@
+{
+  "TaskName": "ripple",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "common average reference",
+  "RecordingDuration": 5505.376,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 1,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

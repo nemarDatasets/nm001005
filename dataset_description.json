@@ -1,0 +1,36 @@
+{
+  "Name": "Widespread ripples synchronize human cortical activity during sleep, waking, and memory recall",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Dickey, Charles W",
+    "Verzhbinsky, Ilya A",
+    "Jiang, Xi",
+    "Rosen, Burke Q",
+    "Kajfez, Sophie",
+    "Stedelin, Brittany",
+    "Shih, Jerry J",
+    "Ben-Haim, Sharona",
+    "Raslan, Ahmed M",
+    "Eskandar, Emad N",
+    "Gonzalez-Martinez, Jorge",
+    "Cash, Sydney S",
+    "Halgren, Eric"
+  ],
+  "EthicsApprovals": [
+    "All patients gave fully informed written consent for their data to be used for research. This study was approved by the local Institutional Review Boards at Cleveland Clinic, University of California San Diego, Oregon Health & Science University, and Partners HealthCare (including Massachusetts General Hospital). (europepmc:PMC9282280 (doi:10.1073/pnas.2107797119))"
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/record/6270016",
+    "https://doi.org/10.1073/pnas.2107797119"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/record/6270016",
+      "DOI": "doi:10.5281/zenodo.6270016"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
