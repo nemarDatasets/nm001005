@@ -1,0 +1,179 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Dickey, Charles W": {
+      "orcid": "0000-0002-9118-8605",
+      "affiliations": [
+        {
+          "name": "University of California, San Diego"
+        }
+      ]
+    },
+    "Verzhbinsky, Ilya A": {
+      "orcid": "0000-0002-7890-8559",
+      "affiliations": [
+        {
+          "name": "University of California, San Diego"
+        }
+      ]
+    },
+    "Jiang, Xi": {
+      "orcid": "0000-0003-4257-7628",
+      "affiliations": [
+        {
+          "name": "University of California, San Diego"
+        }
+      ]
+    },
+    "Rosen, Burke Q": {
+      "orcid": "0000-0002-5049-8316",
+      "affiliations": [
+        {
+          "name": "University of California, San Diego"
+        }
+      ]
+    },
+    "Kajfez, Sophie": {
+      "orcid": "0000-0002-6787-2490",
+      "affiliations": [
+        {
+          "name": "University of California, San Diego"
+        }
+      ]
+    },
+    "Stedelin, Brittany": {
+      "orcid": "0000-0001-5368-4299",
+      "affiliations": [
+        {
+          "name": "Oregon Health & Science University"
+        }
+      ]
+    },
+    "Shih, Jerry J": {
+      "orcid": "0000-0002-0680-0362",
+      "affiliations": [
+        {
+          "name": "University of California, San Diego"
+        }
+      ]
+    },
+    "Ben-Haim, Sharona": {
+      "orcid": "0000-0002-3864-6443",
+      "affiliations": [
+        {
+          "name": "University of California, San Diego"
+        }
+      ]
+    },
+    "Raslan, Ahmed M": {
+      "orcid": "0000-0002-8421-7105",
+      "affiliations": [
+        {
+          "name": "Oregon Health & Science University"
+        }
+      ]
+    },
+    "Eskandar, Emad N": {
+      "orcid": "0000-0002-0682-2625",
+      "affiliations": [
+        {
+          "name": "Albert Einstein College of Medicine"
+        }
+      ]
+    },
+    "Gonzalez-Martinez, Jorge": {
+      "orcid": "0000-0002-9936-7034",
+      "affiliations": [
+        {
+          "name": "Cleveland Clinic"
+        }
+      ]
+    },
+    "Cash, Sydney S": {
+      "orcid": "0000-0002-4557-6391",
+      "affiliations": [
+        {
+          "name": "Harvard Medical School"
+        }
+      ]
+    },
+    "Halgren, Eric": {
+      "orcid": "0000-0001-5926-6872",
+      "affiliations": [
+        {
+          "name": "University of California, San Diego"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.6270016",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1073/pnas.2107797119",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001005",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001005",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Widespread ripples synchronize human cortical activity during sleep, waking, and memory recall",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "1.72 GB (195 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "This dataset contains intracranial EEG (iEEG) recordings from human patients with epilepsy, collected to study cortical ripple oscillations. The recordings span sleep, waking, and memory recall, and show that ripples occur widely across the cortex and synchronize activity across regions. The data are BIDS-formatted and were originally released on Zenodo.",
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "ripples"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "Memory",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
+    },
+    {
+      "term": "cortical synchronization"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    }
+  ],
+  "source_hash": "81da0c41965f6c640a4492b3d94b4209deb2e81ba8075b760888e88daf5dfc43"
+}
