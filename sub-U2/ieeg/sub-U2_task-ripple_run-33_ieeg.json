@@ -2,13 +2,19 @@
   "TaskName": "ripple",
   "SamplingFrequency": 1000.0,
   "PowerLineFrequency": 60.0,
-  "SoftwareFilters": "n/a",
-  "iEEGReference": "common average reference",
+  "SoftwareFilters": {
+    "SourceAuthorsPreprocessing": {
+      "Description": "Spike-template subtraction, resampling to 1000 Hz, notch filters at 60 Hz and harmonics (PreprocessUtahArray.m)."
+    }
+  },
+  "iEEGReference": "n/a",
   "RecordingDuration": 6053.513,
-  "RecordingType": "continuous",
+  "RecordingType": "epoched",
   "EEGChannelCount": 0,
   "ECOGChannelCount": 0,
   "SEEGChannelCount": 1,
   "DBSChannelCount": 0,
-  "MiscChannelCount": 0
+  "MiscChannelCount": 0,
+  "EpochLength": 4.001,
+  "TaskDescription": "Ripple-locked LFP segments for one sorted unit of a Utah array (sleep/waking recordings of Dickey et al. 2022), stored back to back. Segments of neighbouring ripples can overlap in time. Derived data, not a continuous recording."
 }

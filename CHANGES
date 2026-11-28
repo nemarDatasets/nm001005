@@ -1,2 +1,5 @@
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
+  - 2026-11-28: DatasetType set to derivative and RecordingType to epoched: the files are ripple-locked LFP segments from the authors' analysis release, not continuous recordings.
+  - 2026-11-28: Amplitude unit set to n/a and the hard-coded 'common average reference' removed (neither is stated by the source); README rewritten from the source.
+  - BrainVision headers: channel unit changed from uV to ARU (arbitrary units); sample values unchanged.

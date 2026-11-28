@@ -1,7 +1,7 @@
 {
   "Name": "Widespread ripples synchronize human cortical activity during sleep, waking, and memory recall",
   "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Version": "1.0.0",
   "Authors": [
@@ -20,7 +20,7 @@
     "Halgren, Eric"
   ],
   "EthicsApprovals": [
-    "All patients gave fully informed written consent for their data to be used for research. This study was approved by the local Institutional Review Boards at Cleveland Clinic, University of California San Diego, Oregon Health & Science University, and Partners HealthCare (including Massachusetts General Hospital). (europepmc:PMC9282280 (doi:10.1073/pnas.2107797119))"
+    "All patients gave fully informed written consent for their data to be used for research. This study was approved by the local Institutional Review Boards at Cleveland Clinic, University of California San Diego, Oregon Health & Science University, and Partners HealthCare (including Massachusetts General Hospital)."
   ],
   "ReferencesAndLinks": [
     "https://zenodo.org/record/6270016",
@@ -32,5 +32,15 @@
       "DOI": "doi:10.5281/zenodo.6270016"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "GeneratedBy": [
+    {
+      "Name": "Source authors' analysis pipeline (Dickey et al., PNAS 2022)",
+      "Description": "Utah-array channels processed with the authors' PreprocessUtahArray.m (unit spikes removed by template subtraction, resampled to 1000 Hz, 60 Hz and harmonics notch-filtered; an average reference is optional in that script) and cut into 4001-sample segments around detected ripples for each sorted unit (files ripple_spike_mat_LFP_DR_{pyr,int}.mat, described by the source README as 'ripple LFPs')."
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "Conversion of the source files to BrainVision (IEEE float32) with BIDS sidecars; no filtering, re-referencing or resampling was applied in this step."
+    }
+  ]
 }

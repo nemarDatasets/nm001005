@@ -1,2 +1,2 @@
-name	type	units	low_cutoff	high_cutoff	sampling_frequency	status	status_description
-UA09	SEEG	uV	n/a	n/a	1000	good	n/a
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	status	status_description	description
+UA09	SEEG	n/a	n/a	n/a	1000	good	n/a	LFP at the electrode of one sorted unit; the label is positional, the source gives no electrode name
