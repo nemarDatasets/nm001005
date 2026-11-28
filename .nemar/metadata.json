@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Widespread ripples synchronize human cortical activity during sleep, waking, and memory recall",
+  "description": "This derivative dataset contains ripple-centred local field potential (LFP) segments from Utah-array recordings in three patients, taken from the analysis release of Dickey et al. (PNAS 2022). For each sorted unit, 4001-sample segments (1000 Hz) around detected ripples are stored as epoched data converted to BIDS with BrainVision files. It supports study of widespread cortical ripples that synchronize activity during sleep, waking, and memory recall.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Dickey, Charles W": {
       "orcid": "0000-0002-9118-8605",
@@ -107,6 +111,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "ripples"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "memory recall"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.6270016",
@@ -129,16 +155,13 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Widespread ripples synchronize human cortical activity during sleep, waking, and memory recall",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
-    "1.72 GB (195 files)"
+    "1.72 GB (272 files)"
   ],
   "formats": [
     ".eeg",
@@ -148,32 +171,6 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "This dataset contains intracranial EEG (iEEG) recordings from human patients with epilepsy, collected to study cortical ripple oscillations. The recordings span sleep, waking, and memory recall, and show that ripples occur widely across the cortex and synchronize activity across regions. The data are BIDS-formatted and were originally released on Zenodo.",
-  "keywords": [
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "ripples"
-    },
-    {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
-      "term": "Memory",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
-    },
-    {
-      "term": "cortical synchronization"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    }
-  ],
-  "source_hash": "81da0c41965f6c640a4492b3d94b4209deb2e81ba8075b760888e88daf5dfc43"
+  "methods_description": "Utah-array channels were preprocessed with the source authors' pipeline (unit spike template subtraction, resampling to 1000 Hz, notch filtering at 60 Hz and harmonics) and cut into 4001-sample segments around detected ripples for each sorted unit. Files were converted to BrainVision float32 with BIDS sidecars, without additional filtering, re-referencing or resampling.",
+  "source_hash": "e69bd31d6d9f723043274ff9ac354d446424078e2fc9272422fa6bc2b396bb1e"
 }
