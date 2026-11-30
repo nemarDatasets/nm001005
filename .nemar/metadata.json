@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Widespread ripples synchronize human cortical activity during sleep, waking, and memory recall",
-  "description": "This derivative dataset contains ripple-centred local field potential (LFP) segments from Utah-array recordings in three patients, taken from the analysis release of Dickey et al. (PNAS 2022). For each sorted unit, 4001-sample segments (1000 Hz) around detected ripples are stored as epoched data converted to BIDS with BrainVision files. It supports study of widespread cortical ripples that synchronize activity during sleep, waking, and memory recall.",
+  "description": "This derivative dataset contains ripple-centred local field potential (LFP) segments from Utah-array recordings in three patients, taken from the analysis release of Dickey et al. (PNAS 2022). For each sorted unit, 4001-sample segments at 1000 Hz around detected ripples are stored consecutively in one file per unit. The data are epoched ripple LFPs and not continuous recordings. They support study of widespread cortical ripples that synchronize human cortical activity during sleep, waking, and memory recall.",
+  "methods_description": "Utah-array channels were preprocessed with the source authors' PreprocessUtahArray.m. Unit spikes were removed by template subtraction, the signal was resampled to 1000 Hz, and 60 Hz and its harmonics were notch-filtered. The data were cut into 4001-sample segments around detected ripples for each sorted unit. The segments were then converted to BrainVision format (float32) with BIDS sidecars, with no further filtering, re-referencing or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -131,6 +132,9 @@
     },
     {
       "term": "memory recall"
+    },
+    {
+      "term": "human cortex"
     }
   ],
   "related_identifiers": [
@@ -161,16 +165,16 @@
     "ieeg"
   ],
   "sizes": [
-    "1.72 GB (272 files)"
+    "1.72 GB (292 files)"
   ],
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "Utah-array channels were preprocessed with the source authors' pipeline (unit spike template subtraction, resampling to 1000 Hz, notch filtering at 60 Hz and harmonics) and cut into 4001-sample segments around detected ripples for each sorted unit. Files were converted to BrainVision float32 with BIDS sidecars, without additional filtering, re-referencing or resampling.",
-  "source_hash": "e69bd31d6d9f723043274ff9ac354d446424078e2fc9272422fa6bc2b396bb1e"
+  "source_hash": "cc6456e965a9d3a6f4ffbd4ec23cee0f92df0c99278082ce4e5d8cda00ef09ba"
 }
