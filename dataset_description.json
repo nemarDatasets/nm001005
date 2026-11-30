@@ -42,5 +42,6 @@
       "Name": "nemar-digestion-framework",
       "Description": "Conversion of the source files to BrainVision (IEEE float32) with BIDS sidecars; no filtering, re-referencing or resampling was applied in this step."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001005"
 }
